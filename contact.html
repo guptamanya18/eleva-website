@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — ELEVA</title>
+<meta name="description" content="Get in touch with the ELEVA team.">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;0,700;1,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="announce">✨ <strong>First Drop Coming Soon</strong> — join the waitlist for early access</div>
+
+<header class="site-header">
+  <div class="wrap nav-row">
+    <a href="index.html" class="logo">ELEVA<sup>™</sup></a>
+    <nav class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="about.html">Our Story</a>
+      <a href="contact.html" class="active">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <a href="https://www.instagram.com/eleva_fashion_/" target="_blank" rel="noopener" class="icon-btn"><span class="label">Instagram</span> ↗</a>
+      <button class="burger" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+  <div class="mobile-nav">
+    <a href="index.html">Home</a>
+    <a href="shop.html">Shop</a>
+    <a href="about.html">Our Story</a>
+    <a href="contact.html">Contact</a>
+    <a href="https://www.instagram.com/eleva_fashion_/" target="_blank" rel="noopener">Instagram ↗</a>
+  </div>
+</header>
+
+<main>
+  <div class="page-hero">
+    <span class="breadcrumb">Contact</span>
+    <h1>We'd Love to Hear From You</h1>
+    <p>Questions about sizing, an order, or just want to say hi — drop us a message.</p>
+  </div>
+
+  <section>
+    <div class="wrap contact-grid">
+      <form data-eleva-form action="https://formspree.io/f/YOUR_FORM_ID" method="POST" class="reveal in">
+        <div class="field">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" name="name" placeholder="Your name" required>
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required>
+        </div>
+        <div class="field">
+          <label for="subject">Subject</label>
+          <select id="subject" name="subject">
+            <option>General Question</option>
+            <option>Order Support</option>
+            <option>Sizing Help</option>
+            <option>Wholesale / Collaboration</option>
+            <option>Something Else</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" placeholder="How can we help?" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-dark">Send Message</button>
+      </form>
+
+      <div class="contact-info-card reveal in">
+        <h3>Other Ways to Reach Us</h3>
+        <div class="row">📧 <a href="mailto:hello@elevafashion.in">hello@elevafashion.in</a></div>
+        <div class="row">📷 <a href="https://www.instagram.com/eleva_fashion_/" target="_blank" rel="noopener">@eleva_fashion_</a> on Instagram</div>
+        <div class="row">⏱️ We usually reply within 24 hours</div>
+        <div class="elevation-line"></div>
+        <h3>Before You Write In</h3>
+        <p style="color:var(--ink-soft); font-size:14px;">Looking for sizing details or shipping timelines? Check our <a href="policies.html#shipping" style="text-decoration:underline;">Shipping &amp; Size Guide</a> — most questions are answered there.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">ELEVA<sup>™</sup></a>
+        <p>Minimal, premium, affordable clothing — built for the everyday. Confidence woven into every thread.</p>
+        <div class="footer-social">
+          <a href="https://www.instagram.com/eleva_fashion_/" target="_blank" rel="noopener" aria-label="Instagram">IG</a>
+        </div>
+      </div>
+      <div>
+        <h4>Shop</h4>
+        <ul>
+          <li><a href="shop.html">All Products</a></li>
+          <li><a href="shop.html?collection=essentials">Essentials</a></li>
+          <li><a href="shop.html?collection=statement-layers">Statement Layers</a></li>
+          <li><a href="shop.html?collection=weekend-edit">Weekend Edit</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about.html">Our Story</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="policies.html#shipping">Size Guide</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Policies</h4>
+        <ul>
+          <li><a href="policies.html#shipping">Shipping Policy</a></li>
+          <li><a href="policies.html#returns">Returns &amp; Exchanges</a></li>
+          <li><a href="policies.html#privacy">Privacy Policy</a></li>
+          <li><a href="policies.html#terms">Terms of Service</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> ELEVA. All rights reserved.</span>
+      <span>Made in India 🇮🇳</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/products.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
